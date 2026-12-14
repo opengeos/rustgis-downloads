@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "product": "RustGIS",
+  "generated_at": "2026-12-14T01:07:42Z",
+  "max_mirrored_bytes": 104857600,
+  "release": {
+    "tag": "v0.11.0",
+    "name": "v0.11.0",
+    "published_at": "2026-12-14T00:07:04Z",
+    "github_url": "https://github.com/opengeos/RustGIS/releases/tag/v0.11.0"
+  },
+  "artifacts": [
+    {
+      "name": "rustgis-0.11.0-1.aarch64.rpm",
+      "size": 115852767,
+      "content_type": "application/x-rpm",
+      "digest": "sha256:78b00b74c66f884242c46c01410750ab8252852d5b7a53eaf76ae8d855aa80f0",
+      "mirrored": false,
+      "download_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/rustgis-0.11.0-1.aarch64.rpm",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/rustgis-0.11.0-1.aarch64.rpm"
+    },
+    {
+      "name": "rustgis-0.11.0-1.x86_64.rpm",
+      "size": 118476910,
+      "content_type": "application/x-rpm",
+      "digest": "sha256:7d6ed7e03c7c60e151ae93808f407b725fc56f593b38b62e1038a968558de2af",
+      "mirrored": false,
+      "download_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/rustgis-0.11.0-1.x86_64.rpm",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/rustgis-0.11.0-1.x86_64.rpm"
+    },
+    {
+      "name": "RustGIS-0.11.0-android-arm64.apk",
+      "size": 131278519,
+      "content_type": "application/vnd.android.package-archive",
+      "digest": "sha256:029c1ecbcf687069957d4413e31662e5350d0991aafe9633a1ad7ab555914b7e",
+      "mirrored": false,
+      "download_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-android-arm64.apk",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-android-arm64.apk"
+    },
+    {
+      "name": "RustGIS-0.11.0-android-x86_64.apk",
+      "size": 151041716,
+      "content_type": "application/vnd.android.package-archive",
+      "digest": "sha256:49d81d12c968110befe3e9894227815750a02338f5f3cefb9e76a04e7c698363",
+      "mirrored": false,
+      "download_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-android-x86_64.apk",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-android-x86_64.apk"
+    },
+    {
+      "name": "RustGIS-0.11.0-linux-aarch64.AppImage",
+      "size": 106752520,
+      "content_type": "application/vnd.appimage",
+      "digest": "sha256:6aa4f46a7f1df6815c89585940ed9b7537fa0446a6ca9c7d32b3adc2613f6daa",
+      "mirrored": false,
+      "download_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-linux-aarch64.AppImage",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-linux-aarch64.AppImage"
+    },
+    {
+      "name": "RustGIS-0.11.0-linux-aarch64.AppImage.zsync",
+      "size": 182687,
+      "content_type": "application/octet-stream",
+      "digest": "sha256:170ea67ab6aca6dbf1d26c6181e50d0450aa6be05182cccddb447596d7c9ff26",
+      "mirrored": true,
+      "download_url": "https://downloads.rustgis.app/artifacts/RustGIS-0.11.0-linux-aarch64.AppImage.zsync",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-linux-aarch64.AppImage.zsync"
+    },
+    {
+      "name": "RustGIS-0.11.0-linux-aarch64.tar.gz",
+      "size": 116411741,
+      "content_type": "application/x-gtar",
+      "digest": "sha256:103dc426ff319dcb4b4b64a755f7ab53b4159346e32245d4fbf43245d3c87cc7",
+      "mirrored": false,
+      "download_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-linux-aarch64.tar.gz",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-linux-aarch64.tar.gz"
+    },
+    {
+      "name": "RustGIS-0.11.0-linux-x86_64.AppImage",
+      "size": 109939192,
+      "content_type": "application/vnd.appimage",
+      "digest": "sha256:c8aeb0911ee9194bdb225eb499c74c921f6a20a451973b5231179616239e1e0e",
+      "mirrored": false,
+      "download_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-linux-x86_64.AppImage",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-linux-x86_64.AppImage"
+    },
+    {
+      "name": "RustGIS-0.11.0-linux-x86_64.AppImage.zsync",
+      "size": 188131,
+      "content_type": "application/octet-stream",
+      "digest": "sha256:4507edf31961d934f410900dfcf4c23b1fe87415aa3bf644b4a8b14c83a91f1e",
+      "mirrored": true,
+      "download_url": "https://downloads.rustgis.app/artifacts/RustGIS-0.11.0-linux-x86_64.AppImage.zsync",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-linux-x86_64.AppImage.zsync"
+    },
+    {
+      "name": "RustGIS-0.11.0-linux-x86_64.tar.gz",
+      "size": 119267718,
+      "content_type": "application/x-gtar",
+      "digest": "sha256:3bf0bf007287947946c8d23dcd7c2aa7fac37e0738d1f88ee8e1f89122030373",
+      "mirrored": false,
+      "download_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-linux-x86_64.tar.gz",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-linux-x86_64.tar.gz"
+    },
+    {
+      "name": "RustGIS-0.11.0-macos-aarch64.dmg",
+      "size": 68116148,
+      "content_type": "application/x-apple-diskimage",
+      "digest": "sha256:bc33215888ac11aa030889678a6553030dd1d1ee666a809d8068a658feff7878",
+      "mirrored": true,
+      "download_url": "https://downloads.rustgis.app/artifacts/RustGIS-0.11.0-macos-aarch64.dmg",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-macos-aarch64.dmg"
+    },
+    {
+      "name": "RustGIS-0.11.0-macos-x86_64.dmg",
+      "size": 76943058,
+      "content_type": "application/x-apple-diskimage",
+      "digest": "sha256:44c8bcd738b0099744d5c1ab6fb7f9830bb55aef1142eb464bce15098922b73e",
+      "mirrored": true,
+      "download_url": "https://downloads.rustgis.app/artifacts/RustGIS-0.11.0-macos-x86_64.dmg",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-macos-x86_64.dmg"
+    },
+    {
+      "name": "RustGIS-0.11.0-web.zip",
+      "size": 32009450,
+      "content_type": "application/zip",
+      "digest": "sha256:4f3af11368c23b8a075e889e2d5a2ae1111391afb0de1e1f5ae8ff92070443f0",
+      "mirrored": true,
+      "download_url": "https://downloads.rustgis.app/artifacts/RustGIS-0.11.0-web.zip",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-web.zip"
+    },
+    {
+      "name": "RustGIS-0.11.0-windows-aarch64-portable.zip",
+      "size": 94535466,
+      "content_type": "application/zip",
+      "digest": "sha256:c81e65415dae97a84ae3a84bcebab55a2dda72b445a01a95032dc06d702cd113",
+      "mirrored": true,
+      "download_url": "https://downloads.rustgis.app/artifacts/RustGIS-0.11.0-windows-aarch64-portable.zip",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-windows-aarch64-portable.zip"
+    },
+    {
+      "name": "RustGIS-0.11.0-windows-aarch64-setup.exe",
+      "size": 62460759,
+      "content_type": "application/octet-stream",
+      "digest": "sha256:606a858277bb2915b20b6b8921dc6ae52dddd6ac7c8efa0ad642c6fac8a11f7a",
+      "mirrored": true,
+      "download_url": "https://downloads.rustgis.app/artifacts/RustGIS-0.11.0-windows-aarch64-setup.exe",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-windows-aarch64-setup.exe"
+    },
+    {
+      "name": "RustGIS-0.11.0-windows-aarch64.msi",
+      "size": 72826880,
+      "content_type": "application/x-msi",
+      "digest": "sha256:6ef3ef036a91a59e65a48f25238a2ba719dd2edff6bdc3e11656c4a25885ac9f",
+      "mirrored": true,
+      "download_url": "https://downloads.rustgis.app/artifacts/RustGIS-0.11.0-windows-aarch64.msi",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-windows-aarch64.msi"
+    },
+    {
+      "name": "RustGIS-0.11.0-windows-x86_64-portable.zip",
+      "size": 104040204,
+      "content_type": "application/zip",
+      "digest": "sha256:f7801e4fbe625783b99ad6058562f907bf31e93d16934e3f1210212f13448e3d",
+      "mirrored": true,
+      "download_url": "https://downloads.rustgis.app/artifacts/RustGIS-0.11.0-windows-x86_64-portable.zip",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-windows-x86_64-portable.zip"
+    },
+    {
+      "name": "RustGIS-0.11.0-windows-x86_64-setup.exe",
+      "size": 72584183,
+      "content_type": "application/octet-stream",
+      "digest": "sha256:9a86da824aa0d6c80234580a16ff6061dd1f42a3a5a1c6e42e87975de52c2fc2",
+      "mirrored": true,
+      "download_url": "https://downloads.rustgis.app/artifacts/RustGIS-0.11.0-windows-x86_64-setup.exe",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-windows-x86_64-setup.exe"
+    },
+    {
+      "name": "RustGIS-0.11.0-windows-x86_64.msi",
+      "size": 81362944,
+      "content_type": "application/x-msi",
+      "digest": "sha256:958154fa5c57e6f821312d6a3bacd8025fa0dbdf11e19b5dd6861c2e90d158f2",
+      "mirrored": true,
+      "download_url": "https://downloads.rustgis.app/artifacts/RustGIS-0.11.0-windows-x86_64.msi",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/RustGIS-0.11.0-windows-x86_64.msi"
+    },
+    {
+      "name": "rustgis-cli-0.11.0-macos-aarch64.tar.gz",
+      "size": 42528803,
+      "content_type": "application/x-gtar",
+      "digest": "sha256:f5c7b91aaeb36c00c0d9d7d8e72b4fabe37df32743e5c9f9d4b2799185539886",
+      "mirrored": true,
+      "download_url": "https://downloads.rustgis.app/artifacts/rustgis-cli-0.11.0-macos-aarch64.tar.gz",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/rustgis-cli-0.11.0-macos-aarch64.tar.gz"
+    },
+    {
+      "name": "rustgis-cli-0.11.0-macos-x86_64.tar.gz",
+      "size": 48080137,
+      "content_type": "application/x-gtar",
+      "digest": "sha256:b91da78d07da65055f1f56330b07ccfcfa3aca739e298a27231465678be98cbd",
+      "mirrored": true,
+      "download_url": "https://downloads.rustgis.app/artifacts/rustgis-cli-0.11.0-macos-x86_64.tar.gz",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/rustgis-cli-0.11.0-macos-x86_64.tar.gz"
+    },
+    {
+      "name": "rustgis_0.11.0_amd64.deb",
+      "size": 85429640,
+      "content_type": "application/x-debian-package",
+      "digest": "sha256:cf7c9d11b776a097731ce0c6da26cfee49299283c7c8a8250bead1d1f7860f38",
+      "mirrored": true,
+      "download_url": "https://downloads.rustgis.app/artifacts/rustgis_0.11.0_amd64.deb",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/rustgis_0.11.0_amd64.deb"
+    },
+    {
+      "name": "rustgis_0.11.0_arm64.deb",
+      "size": 81037252,
+      "content_type": "application/x-debian-package",
+      "digest": "sha256:83f351456573be07d588f121c140f4181c89346e021b29b218fcdde9e9684c7d",
+      "mirrored": true,
+      "download_url": "https://downloads.rustgis.app/artifacts/rustgis_0.11.0_arm64.deb",
+      "github_url": "https://github.com/opengeos/RustGIS/releases/download/v0.11.0/rustgis_0.11.0_arm64.deb"
+    }
+  ],
+  "mirrored_bytes": 922325742,
+  "mirrored_count": 15,
+  "github_only_count": 8
+}
